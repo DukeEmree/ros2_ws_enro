@@ -24,8 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-        'uzaklik_istemci = enro_py.uzaklik_istemci:main',
-        'uzaklik_sunucu = enro_py.uzaklik_sunucu:main',
+        'uzaklik_istemci = enro_uzaklik.uzaklik_istemci:main',
+        'uzaklik_sunucu = enro_uzaklik.uzaklik_sunucu:main',
         ],
     },
 )
